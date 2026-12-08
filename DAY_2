@@ -136,3 +136,32 @@ class Main{
     
     }
 }
+
+11. ELECTRICITY BILL CALCULATION
+1 to 100 units - Rs. 10/unit
+100 to 200 units - Rs. 15/unit
+200 to 300 units - Rs. 20/unit
+above 300 units - Rs. 25/unit
+
+Example:
+IP -> U = 250 //100+100+50
+OP -> 3500
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("U = ");
+        int a = sc.nextInt();
+        
+        if (a<=100)
+        System.out.print(a*10);
+        else if(a<=200)
+        System.out.print(1000 + (a-100)*15);
+        else if (a<=300)
+        System.out.print(2500 + (a-200)*20);
+        else
+        System.out.print(4500 + (a-300)*25);
+        
+    }
+}
