@@ -1,4 +1,4 @@
-1. By using escape sequence 
+1. BY USING ESCAPE SEQUENCE 
 class Main{
     public static void main (String[] args) {
         System.out.println("NGP \"CS\" batch");
@@ -6,7 +6,7 @@ class Main{
     }
 }
 
-2. Unit digit
+2. UNIT DIGIT
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -17,7 +17,7 @@ class Main{
     }
 }
 
-3. Get float input from user and print it
+3. GET FLOAT INPUT FROM USER AND PRINT IT 
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -38,7 +38,7 @@ class Main{
     }
 }
 
-4. Get character input from user and print it
+4. GET CHARACTER INPUT FROM USER AND PRINT IT 
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -49,7 +49,7 @@ class Main{
     }
 }
 
-5. Check given number equals to zero
+5. CHECK GIVEN NUMBER EQUALS ZERO
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -62,7 +62,7 @@ class Main{
     }
 }
 
-6. Greatest of two numbers
+6. GREATEST OF TWO NUMBERS
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -77,3 +77,22 @@ class Main{
         System.out.print(b + " is greater");
     }
 }
+
+7. CHECK WHETHER NUMBER IS POSITIVE OR NEGATIVE OR ZERO 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("a :");
+        int a = sc.nextInt();
+        // System.out.print("b :");
+        // int b = sc.nextInt();
+        if (a>0)
+        System.out.print(a + " is Positive");
+        else if (a==0)
+        System.out.print(a +" is Zero");
+        else
+        System.out.print(a + " is Negative");
+    }
+}
+
