@@ -1,0 +1,52 @@
+1. By using escape sequence 
+class Main{
+    public static void main (String[] args) {
+        System.out.println("NGP \"CS\" batch");
+        
+    }
+}
+
+2. Unit digit
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int a = sc.nextInt();
+        System.out.println(a%10);
+        sc.close();
+    }
+}
+
+3. Get float input from user and print it
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        float a = sc.nextFloat();
+        System.out.println(a);
+        sc.close();
+    }
+}
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        float a = sc.nextFloat();
+        System.out.printf("%.8f", a);
+        sc.close();
+    }
+}
+
+4. Get character input from user and print it
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        char a = sc.next().charAt(0);
+        System.out.print(a);
+        sc.close();
+    }
+}
+
+
