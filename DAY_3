@@ -156,3 +156,23 @@ class Main{
         System.out.print(fact);
     }
 }
+
+7. MULTIPLICATION TABLE 
+
+3 2        1*2=2
+           2*2=4
+           3*2=6
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int n = sc.nextInt();
+        
+        for (int i = 1; i<=a; i++){
+        System.out.printf("%d*%d=%d", i, n, i*n);
+        System.out.println();
+        }
+    }
+}
