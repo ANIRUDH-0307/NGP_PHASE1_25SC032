@@ -1,0 +1,57 @@
+1. CHECKING TIME VALIDITY 
+0 0 0    VALID
+23 60 0  INVALID
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Time = ");
+        int hr = sc.nextInt();
+        int min = sc.nextInt();
+        int sec = sc.nextInt();
+        
+        
+        if ((hr >= 0 && hr <= 23) && (min >= 0 && min <= 59 ) && (sec >= 0 && sec <= 59))
+        System.out.print("VALID");
+        else
+        System.out.print("INVALID");
+        
+    }
+}
+
+2. SWITCH STATEMENT
+1   CSE
+2   EEE
+3   CSBS
+4   CS
+5   AIML
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("CHOICE = ");
+        int c = sc.nextInt();
+        
+    switch (c){
+        case 1:
+            System.out.print("CSE");
+            break;
+        case 2:
+            System.out.print("EEE");
+            break;
+        case 3:
+            System.out.print("CSBS");
+            break;
+        case 4:
+            System.out.print("CS");
+            break;
+        case 5:
+            System.out.print("AIML");
+            break;
+        default :
+            System.out.print("INVALID INPUT");
+    }
+    }
+}
