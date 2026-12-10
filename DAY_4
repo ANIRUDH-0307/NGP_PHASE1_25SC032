@@ -1,0 +1,39 @@
+1. COUNT NUMBER OF PRIME DIGITS
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        
+        int count = 0;
+        while (n != 0){
+            int d = n%10;
+            if (d == 2 || d == 3 || d == 5 || d == 7) count ++;
+            n /= 10;
+        }
+        System.out.print("No. of prime digits: " + count);
+    }
+}
+
+2. CHECKING WHETHER A NUMBER IS A PRIME NUMBER OR NOT
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        
+        int count = 0;
+        for (int i = 2; i <= n/2; i++){
+            if (n%i == 0){
+                count ++;
+                System.out.print("Not a Prime Number");
+                break;
+            }
+        }
+        if (count == 0) System.out.print("Prime Number");
+    }
+}
+
+3. 
