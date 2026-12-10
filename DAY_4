@@ -86,3 +86,50 @@ class Main{
 }
 
 
+4. PALINDROME NUMBER OR NOT 
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int orig = n;
+        int rev = 0;
+        while (n != 0){
+            int d = n%10;
+            rev = rev*10 + d;
+            n /= 10;
+        }
+        
+        if (orig == rev) System.out.print( "PALINDROME");
+        else System.out.print("NOT PALINDROME");
+        
+    }
+}
+
+5. ARMSTRONG NUMBER OR NOT
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int orig = n;
+        int arm = 0;
+        int count = 0;
+        while (n != 0){
+            count ++;
+            n /= 10;
+        }
+        n = orig;
+        while (n != 0){
+            int d = n%10;
+            arm = arm+ (int)Math.pow(d,count);
+            n /= 10;
+        }
+        
+        if (orig == arm) System.out.print( "ARMSTRONG NUMBER");
+        else System.out.print("NOT ARMSTRONG NUMBER");
+        
+    }
+}
