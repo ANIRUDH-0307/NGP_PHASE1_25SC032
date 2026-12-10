@@ -37,4 +37,52 @@ class Main{
     }
 }
 
-3. 
+3. PRIME NUMBER IN A GIVEN RANGE      # IMPORTANT TCS QUESTION
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+        for (int j = n; j <= m; j++){
+            if (j <= 1) continue;
+            int count = 0;
+            for (int i = 2; i <= j/2; i++){
+                if (j%i == 0){
+                    count ++;
+                    break;
+                }
+            }
+            if (count == 0) System.out.print(j + " ");
+        }
+    }
+}
+
+
+                                OR
+
+import java.util.*;
+class Main{
+    public static boolean isPrime(int n){
+        if (n <= 1) return false; 
+        for (int i = 2; i < n/2; i++){
+            if (n%i == 0){
+                return false;
+            }
+        }
+        return true;
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+        
+        for (int i = n ; i <= m; i++){
+            if (isPrime(i)) System.out.print(i + " ");
+        }
+        
+    }   
+}
+
+
