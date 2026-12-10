@@ -263,5 +263,3 @@ class Main{
         System.out.print(ans);
     }
 }
-
-12.
