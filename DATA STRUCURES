@@ -37,5 +37,12 @@ Advantages of Array
 2. Memory is allocated continuously.  
 3. Easy access using index values.  
 4. Reduces the number of variables.  
+
 Syntax: 
 datatype arrayname[]=new datatype[];
+
+Why index value starts from 0?
+  
+We have to place the first element in base address, if we started from 1 we can't allocate the pllace for final element.
+Formaula:
+    Base address + (index value * sixe of datatype)
