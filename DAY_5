@@ -68,3 +68,65 @@ class Main{
         }
     }
 }
+
+4. 
+Input = 4
+*******
+**   **
+* * * *
+*  *  *
+* * * *
+**   **
+*******
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        
+        for (int row = 0; row < 2*n -1; row++,System.out.println()){
+            for (int col = 0; col < 2*n -1; col++){
+                if (row == col || (row+col) == 2*n-2 || row == 0 || row == 2*n-2 || col == 0 || col ==  2*n-2) 
+                System.out.print("*");
+                else 
+                System.out.print(" ");
+            }
+        }
+    }
+}
+
+6. ARRAY CREATION
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int arr[] = new int [n];
+        
+        for (int i=0; i<n; i++) arr[i] = sc.nextInt();
+        
+        for(int i=0; i<n; i++) System.out.print(arr[i] +" ");
+
+    }
+}
+
+7. SUM OF ARRAY ELEMENTS
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int arr[] = new int [n];
+        
+        for (int i=0; i<n; i++) arr[i] = sc.nextInt();
+        int sum =0;
+        for(int i=0; i<n; i++) sum+= arr[i];
+        System.out.print("SUM = " + sum);
+
+    }
+}
+
+8. 
