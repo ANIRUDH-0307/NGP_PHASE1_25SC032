@@ -1,0 +1,70 @@
+1. SHAPE PATTERNS
+*****
+*   *
+*   *
+*   *
+*****
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        
+        for (int row = 0; row < n; row++,System.out.println()){
+            for (int col = 0; col < n; col++){
+                if (row == 0 || row == n-1 || col == 0 || col == n-1) 
+                System.out.print("*");
+                else 
+                System.out.print(" ");
+            }
+        }
+    }
+}
+
+2.
+*   *
+ * * 
+  *  
+ * * 
+*   *
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        
+        for (int row = 0; row < n; row++,System.out.println()){
+            for (int col = 0; col < n; col++){
+                if ((row == col) || (col == n - row - 1)) 
+                System.out.print("*");
+                else 
+                System.out.print(" ");
+            }
+        }
+    }
+}
+
+3. 
+0101
+1010
+0101
+1010
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        
+        for (int row = 0; row < n; row++,System.out.println()){
+            for (int col = 0; col < n; col++){
+                if (row%2 == col%2) 
+                System.out.print("0");
+                else 
+                System.out.print("1");
+            }
+        }
+    }
+}
