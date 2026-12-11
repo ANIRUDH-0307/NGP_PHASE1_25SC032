@@ -96,7 +96,7 @@ class Main{
     }
 }
 
-6. ARRAY CREATION
+5. ARRAY CREATION
 
 import java.util.*;
 class Main{
@@ -112,7 +112,7 @@ class Main{
     }
 }
 
-7. SUM OF ARRAY ELEMENTS
+6. SUM OF ARRAY ELEMENTS
 
 import java.util.*;
 class Main{
@@ -129,7 +129,7 @@ class Main{
     }
 }
 
-8. COUNT NUMBER OF ODD AND EVEN ELEMENTS
+7. COUNT NUMBER OF ODD AND EVEN ELEMENTS
 
 import java.util.*;
 class Main{
@@ -149,4 +149,103 @@ class Main{
     }
 }
 
-9. 
+8. PRINT ELEMENTS IN REVERSE ORDER
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int arr[] = new int [n];
+
+        for (int i=0; i<n; i++) {
+            arr[i] = sc.nextInt();
+        }
+        for (int i=0; i<n; i++) System.out.print(arr[n-i -1] + " ");
+        
+    }
+}
+
+9. PRINT AVERAGE OF ELEMENTS WHICH ARE EVEN AND DIVISIBLE BY THREE
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int arr[] = new int [n];
+
+        int sum = 0,c =0;
+        for (int i=0; i<n; i++) {
+            arr[i] = sc.nextInt();
+            if (arr[i]%2 ==0 && arr[i]%3 == 0){
+                sum+= arr[i];
+                c++;
+            }
+        }
+        if (c == 0) return; 
+        double avg = (double)sum/c;
+        System.out.printf("Avg = %.2f",avg);
+        
+    }
+}
+
+10. REVERSING AN ARRAY
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int arr[] = new int [n];
+
+        int s =0, e=n-1;
+        for (int i =0;i<n ;i++ ) arr[i] = sc.nextInt(); 
+        
+        while (s<e){
+            int temp = arr[s];
+            arr[s] = arr[e];
+            arr[e] = temp;
+            s++;
+            e--;
+            
+        }
+        for (int i: arr) System.out.print(i+" ");
+        
+    }
+}
+
+11. LINEAR SEARCH
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int arr[] = new int [n];
+        for (int i =0;i<n ;i++ ) arr[i] = sc.nextInt(); 
+        
+        System.out.print("Enter elemnt to search: ");
+        int s = sc.nextInt();
+        
+        boolean flag = false ;
+        for (int i=0; i<n; i++){
+            if (s == arr[i] ) {
+                flag = true;
+                break;
+            }
+            
+        }
+        
+        if (flag){ 
+            System.out.print("Element found");
+            return;
+        }
+        
+        System.out.print("Not found");
+        
+    }
+}
+
+
+
