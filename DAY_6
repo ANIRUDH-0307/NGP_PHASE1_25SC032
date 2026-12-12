@@ -96,16 +96,17 @@ public class Main{
     public static void main (String[] args) {
         Scanner sc = new Scanner(System.in);
         
-        int n = sc.nextInt();
+        int r = sc.nextInt();
+        int c = sc.nextInt();
         
-        int arr[][] = new int[n][n];
+        int arr[][] = new int[r][c];
         int i,j;
-        for (i=0;i<n;i++){
-            for (j=0;j<n;j++) arr[i][j] = sc.nextInt();
+        for (i=0;i<r;i++){
+            for (j=0;j<c;j++) arr[i][j] = sc.nextInt();
         }
         System.out.println();
-        for (i=0;i<n;i++,System.out.println()){
-            for (j=0; j<n; j++)
+        for (i=0;i<c;i++,System.out.println()){
+            for (j=0; j<r; j++)
             System.out.print(arr[j][i] + " ");
         }
         
