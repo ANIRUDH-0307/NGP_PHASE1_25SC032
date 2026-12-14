@@ -165,3 +165,23 @@ class Main{
     }
 }
 
+11. STRING PALINDROME
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s= sc.nextLine().toLowerCase();
+        String rev ="";
+        
+        
+        for (char ch:s.trim().toCharArray()){
+            rev = ch+rev;
+        }
+        if (rev.equals(s)) System.out.print("Palindrome");
+        else System.out.print("Not a Palindrome");
+    }
+}
+
+
+12. 
