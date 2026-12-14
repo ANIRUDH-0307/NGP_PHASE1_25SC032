@@ -97,3 +97,36 @@ class Main{
         
     }
 }
+
+7. TOGGLE THE CASE
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1= sc.nextLine();
+
+        for (char ch:s1.trim().toCharArray()){
+            if ( ch>='A' && ch<='Z') System.out.print((char)(ch+32));
+            else if (ch>='a' && ch<='z') System.out.print((char)(ch-32));
+            else System.out.print(ch);
+        }
+    }
+}
+
+8. REVERSING A STRING
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1= sc.nextLine();
+        String rev = "";
+        for (char ch:s1.trim().toCharArray()){
+            rev = ch+rev;
+        }
+        System.out.print(rev);
+    }
+}
+
+9. 
