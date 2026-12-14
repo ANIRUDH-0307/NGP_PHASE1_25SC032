@@ -184,4 +184,64 @@ class Main{
 }
 
 
-12. 
+12. LONGEST WORD IN STRING
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        String s = sc.nextLine();
+        String l = "";
+        
+        String w = "";
+        
+        for (char ch: s.toCharArray()){
+            if (ch == ' '){
+                if(w.length() > l.length()) l = w;
+                w = "";
+                continue;
+            }
+            w = w+ch;
+        }
+        
+        if(w.length() > l.length()) l = w;
+        
+        System.out.print(l);
+    }
+}
+
+13. DELETE A SUBSTRING
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        String s = sc.nextLine();
+        int st = sc.nextInt();
+        int e = sc.nextInt();
+        
+        StringBuilder str = new StringBuilder(s);
+        
+        str.delete(st,e);
+        System.out.print(str);
+    }
+}
+
+14. DELETING A SPECIFIC CHARACTER
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        String s = sc.nextLine();
+        int st = sc.nextInt();
+        
+        StringBuilder str = new StringBuilder(s);
+        
+        str.deleteCharAt(st);
+        System.out.print(str);
+    }
+}
