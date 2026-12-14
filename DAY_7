@@ -129,4 +129,39 @@ class Main{
     }
 }
 
-9. 
+9. DISPLAY UNIQUE CHARATERS
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1= sc.nextLine();
+        int arr[] = new int[256];
+        
+        for (char ch:s1.trim().toCharArray()){
+            arr[ch] ++;
+        }
+        for (int i=0; i<256; i++){
+            if (arr[i] == 1) System.out.print((char)(i));
+        }
+    }
+}
+
+10. DISPLAY FREQUENCY OF CAHRACTERS
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1= sc.nextLine();
+        int arr[] = new int[256];
+        
+        for (char ch:s1.trim().toCharArray()){
+            arr[ch] ++;
+        }
+        for (int i=0; i<256; i++){
+            if (arr[i] >=1) System.out.print((char)(i) + ": "+ arr[i] + " ");
+        }
+    }
+}
+
