@@ -52,12 +52,48 @@ class Main{
         Scanner sc = new Scanner(System.in);
         String s1= sc.nextLine();
         
-        int word = 0;
-        for (char ch:s1.trim().toCharArray()){
-            if (ch == ' ') word ++;
+        int v = 0;
+        for (char ch:s1.trim().toLowerCase().toCharArray()){
+            if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') v ++;
         }
         
-        System.out.print(word +1);
+        System.out.print(v);
+        
+    }
+}
+
+5. CONVERTION TO UPPERCASE WITHOUT INBUILT METHODS
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1= sc.nextLine();
+
+        for (char ch:s1.trim().toCharArray()){
+            ch = (char)(ch-32);
+            System.out.print(ch);
+        }
+        
+
+        
+    }
+}
+
+6. CONVERTION TO LOWERCASE WITHOUT INBUILT METHODS
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1= sc.nextLine();
+
+        for (char ch:s1.trim().toCharArray()){
+            ch = (char)(ch+32);
+            System.out.print(ch);
+        }
+        
+
         
     }
 }
