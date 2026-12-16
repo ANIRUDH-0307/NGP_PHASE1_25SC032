@@ -31,3 +31,69 @@ class Main{
         Main obj  = new Main(r,n);
     }
 }
+
+3. AREA OF RECTANGLE USING CONSTRUCTORS
+
+import java.util.*;
+public class Main
+{
+    int length;
+    int breadth;
+    Main(int l,int b){
+        this.length = l;
+        this.breadth = b;
+		System.out.println("Area of the rectangle: "+length*breadth);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    int l = sc.nextInt();
+	    int b = sc.nextInt();
+	    Main obj = new Main(l,b);
+	}
+}
+
+4. SIMPLE INTEREST USING CONSRUCTORS
+
+import java.util.*;
+public class Main
+{
+    int principal;
+    int rate;
+    int time;
+    Main(int p,int r, int t){
+        this.principal = p;
+        this.rate=r;
+        this.time=t;
+    }
+    void interest(){
+        System.out.print("interest: " + (principal*rate*time)/100);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    int p = sc.nextInt();
+	    int r = sc.nextInt();
+	    int q = sc.nextInt();
+	    Main obj = new Main(p,r,q);
+	    obj.interest();
+	}
+}
+
+5. CALCULATE SQUARE AND CUBE USING CONSTRUCTOR
+
+import java.util.*;
+public class Main
+{
+    int p=0;
+    public Main(int n){
+        this.p=n;
+    }
+    void display(){
+        System.out.println("SQUARE: "+(int)Math.pow(p,2)+" \nCUBE: "+(int)Math.pow(p,3));
+    }
+    public static void main(String[] args){
+        Scanner sc= new Scanner(System.in);
+        int n=sc.nextInt();
+        Main obj=new Main(n);
+        obj.display();
+    }
+}
