@@ -234,3 +234,37 @@ class Main
         System.out.println("Balance after withdraw "+obj.getBalance());
     }
 }
+
+9. SUPER KEYWORD
+
+class A{
+    int a = 10;
+    
+    A(){
+        System.out.println("Parent Constructor");
+    }
+    
+    void display(){
+        System.out.println("Parent Display");
+    }
+}
+class B extends A{
+    int a =15;
+    B(){
+        super();
+        System.out.println("Child Constructor");
+    }
+    void display(){
+        super.display();
+        System.out.println("Child Display");
+        System.out.println("Child variable: "+a);
+        System.out.println("Parent variable: "+super.a);
+    }
+    
+}
+class Main{
+    public static void main (String[] args) {
+        B obj = new B();
+        obj.display();
+    }
+}
