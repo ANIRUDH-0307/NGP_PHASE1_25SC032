@@ -1,0 +1,20 @@
+1. SINGLE LEVEL INHERITENCE
+
+class Grandfather{
+    void gen1(){
+        System.out.print(" Silver ");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.print(" Gold ");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Father obj2 = new Father();
+        obj2.gen1();
+        obj2.gen2();
+    }
+} 
+
