@@ -73,3 +73,39 @@ class Main{
     }
 }
 
+4. HYBRID INHERITENCE 
+
+class Grandfather{
+    void gen1(){
+        System.out.println(" Silver ");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println(" Gold ");
+    }
+}
+class Son extends Father{
+    void gen3(){
+        System.out.println(" Diamond ");
+    }
+}
+class Daughter extends Father{
+    void gen3(){
+        System.out.println(" Platinum ");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Son obj2 = new Son();
+        Daughter obj3 = new Daughter();
+        obj2.gen1();
+        obj2.gen2();
+        obj2.gen3();
+        obj3.gen1();
+        obj3.gen2();
+        obj3.gen3();
+    }
+}
+
+5. 
