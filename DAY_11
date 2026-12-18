@@ -264,3 +264,26 @@ class Main{
     }
 }
 
+7. ABSTACT CLASS
+
+abstract class Vehicle{
+    abstract void start();
+}
+class Car extends Vehicle{
+    void start(){
+        System.out.println("Car starts using a key");
+    }
+}
+class Bike extends Vehicle{
+    void start(){
+        System.out.println("Bike starts using selfstart");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Car obj1 = new Car();
+        obj1.start();
+        Bike obj2 = new Bike();
+        obj2.start();
+    }
+}
