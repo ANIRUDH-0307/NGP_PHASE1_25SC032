@@ -19,3 +19,45 @@ class Main{
     }
 }
 
+2. METHOD OVERLOADING (different types of parameters)
+
+import java.util.*;
+class Main{
+    void add(int a, int b){
+        System.out.println("Sum: "+(a+b));
+    }
+    void add(double a,double b){
+        System.out.println("Sum: "+(a+b));
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        double c = sc.nextDouble();
+        double d = sc.nextDouble();
+        Main obj = new Main();    
+        obj.add(a,b);
+        obj.add(c,d);
+    }
+}
+
+3. METHOD OVERLOADING (order of parameters)
+
+import java.util.*;
+class Main{
+    void dis(int a, char b){
+        System.out.println(a + " " + b);
+    }
+    void dis(char a, int b){
+        System.out.println(a+" " +b);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        char b = sc.next().charAt(0);
+        Main obj = new Main();    
+        obj.dis(a,b);
+        obj.dis(b,a);
+        
+    }
+}
