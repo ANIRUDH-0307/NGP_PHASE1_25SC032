@@ -92,9 +92,9 @@ Answer:
 import java.util.*;
 class Student{
     String name;
-    int reg;
+    long reg;
     int marks;
-    Student ( String name, int reg){
+    Student ( String name, long reg){
         this.name = name;
         this.reg = reg;
     }
@@ -118,7 +118,7 @@ class Main{
         System.out.print("Enter Student Name: ");
         String name = sc.nextLine();
         System.out.print("Enter Student Register Number: ");
-        int reg = sc.nextInt();
+        long reg = sc.nextLong();
         System.out.print("Enter Number of Subjects: ");
         int n = sc.nextInt();
         int m1,m2,m3,m4;
@@ -145,12 +145,11 @@ class Main{
                 m3 = sc.nextInt();
                 m4 = sc.nextInt();
                 obj.calculateTotal(m1,m2,m3,m4);
+                break;
             default :
-                System.out.print("Invalid Input");
+                System.out.println("Invalid Input");
                 break;
         }
         sc.close();
     }
 }
-
-5. 
