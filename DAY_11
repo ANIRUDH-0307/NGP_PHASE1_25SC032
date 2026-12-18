@@ -153,3 +153,30 @@ class Main{
         sc.close();
     }
 }
+
+5. METHOD OVERRIDING 
+
+class Payment{
+    void pay(){
+        System.out.println("payment should be processed by bank");
+    }
+}
+class Gpay extends Payment{
+    void pay(){
+        System.out.println("pin is required");
+    }
+}
+class creditcard extends Payment{
+    void pay(){
+        System.out.println("number and expiry date is required");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Payment obj1 = new Gpay();
+        Payment obj2 = new creditcard();
+        
+        obj1.pay();
+        obj2.pay();
+    }
+}
