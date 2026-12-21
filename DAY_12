@@ -66,3 +66,98 @@ class Main{
 
     }
 }
+
+5. REMOVING ELEMENTS USING INDEX (remove() method )
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.remove(1);
+        System.out.println(obj);
+
+    }
+}
+
+6. REMOVNG ELEMENTS USING VALUES(remove() method)
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(40));
+        System.out.println(obj);
+
+    }
+}
+
+7. SIZE OF ARRAYLIST (size() method)
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+       
+        System.out.println(obj.size());
+
+    }
+
+8. CHECK WHETEHER A VALUE IS PRESENT IN ARRAYLIST (contains() method)
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+       
+        System.out.println(obj.contains(50));
+
+    }
+}
+
+9. REMOVING ALL ELEMENTS AND CHECKING WHETHER LIST IS EMPTY (clear() & isEmpty())
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.clear();        
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());
+
+    }
+}
