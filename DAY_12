@@ -1,4 +1,6 @@
- 1. ARRAYLIST 
+ARRAYLIST
+
+1. CREATING ARRAYLIST 
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -10,5 +12,57 @@ class Main{
         obj.add('a');
         
         System.out.print(obj);
+    }
+}
+
+2. GENERIC DATATYPE IN ARRAYLIST
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.print(obj);
+    }
+}
+
+3. INSERT AT POSITION AND GET METHOD 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.add(1,80);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+    }
+}
+
+4. REPLACING ELEMENTS (set() method)
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.set(1,80);
+        System.out.println(obj);
+
     }
 }
