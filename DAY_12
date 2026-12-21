@@ -161,3 +161,24 @@ class Main{
 
     }
 }
+
+10. DISPLAY FIRST AND LAST INDEX OF AN ELEMENT (indexOf() & lasIndexOf())
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        System.out.println(obj.indexOf(20));
+        System.out.println(obj.lastIndexOf(20));
+
+    }
+}
+
+11. 
