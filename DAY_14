@@ -104,3 +104,21 @@ class Main{
     }
 }
 
+7. COUNT NUMBER OF DIGITS
+
+import java.util.*;
+class Main{
+    static int count(int n, int c){
+        if (n==0) return c;
+        return count((n/10),(c+1));
+        
+    }
+    
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter number: ");
+        int n = sc.nextInt();
+        
+        System.out.println("No of digits: " + count(n,0));
+    }
+}
