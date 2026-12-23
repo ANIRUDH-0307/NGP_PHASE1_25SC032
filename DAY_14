@@ -2,7 +2,7 @@
 
 class Main{
     static void dis(int n){
-        if (n>0){
+        if (n>0){ 
             System.out.println(n);
             dis(n-1);
         }
