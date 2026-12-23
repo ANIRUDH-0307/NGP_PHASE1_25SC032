@@ -82,3 +82,25 @@ class Main{
         System.out.println(prod(n));
     }
 }
+
+6. CHECK POWER OF N
+
+import java.util.*;
+class Main{
+    static boolean pow(int n, int p){
+        if (n==1) return true;
+        if (n<=0 || n%p!=0) return false;
+        return pow(n/p,p);
+    }    
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter number: ");
+        int n = sc.nextInt();
+        System.out.print("Enter power: ");
+        int p = sc.nextInt();
+        
+        if (pow(n,p)) System.out.println(n+" is a power of "+p);
+        else System.out.println(n+" is not a power of "+p);
+    }
+}
+
