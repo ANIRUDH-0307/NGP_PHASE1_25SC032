@@ -77,3 +77,23 @@ class Main{
         System.out.println("Maximum consecutive zeroes: " + mcz(a,0,0,0));
     }
 }
+
+5.  REVERSING STRING USING RECURSION 
+
+import java.util.*;
+class Main{
+    static char[] rev(char a[], int s, int e){
+        if (s>=e) return a;
+        char temp = a[s];
+        a[s] = a[e]; 
+        a[e] = temp; 
+        return rev(a,s+1,e-1);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String a = sc.nextLine();
+        System.out.println("Reverse: ");        
+        String rev = new String(rev(a.toCharArray(), 0, a.length()-1));
+        System.out.println(rev);
+    }
+}
