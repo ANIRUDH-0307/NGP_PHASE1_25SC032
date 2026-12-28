@@ -104,3 +104,109 @@ class Main{
     }
 }
 
+3. Count number of even and odd elements
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void ceo(){
+        int ec=0;
+        int oc=0;
+        if(head==null){
+            System.out.println("linked list is empty");
+            return;
+        }
+        tail=head;
+        
+        while(tail!=null){
+            if(tail.data%2==0){
+                ec++;
+            }
+            else oc++;
+            tail=tail.next;
+        }
+        System.out.println("Even element count: "+ ec);
+        System.out.println("Odd element count: "+ oc);
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.ceo();
+    }
+}
+
+4. Finding maximum value
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void max(){
+        int m=Integer.MIN_VALUE;
+        if(head==null){
+            System.out.println("linked list is empty");
+            return;
+        }
+        tail=head;
+        
+        while(tail!=null){
+            if (tail.data > m) m=tail.data;
+            tail=tail.next;
+        }
+        System.out.println("Maximum element: "+ m);
+        
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.max();
+    }
+}
+
