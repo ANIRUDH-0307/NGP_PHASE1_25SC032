@@ -316,3 +316,108 @@ class Main{
         m.search(s);
     }
 }
+
+DOUBLY LINKED LIST
+
+1. Creating ad displaying doubly linked list
+
+import java.util.*;
+class Node{
+    int data;
+    Node next,prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+            return;
+        }
+        
+        tail.next=n;
+        n.prev = tail;
+        tail = n;
+
+    }
+    void display(){
+        if (head == null){
+            System.out.println("Linked list is empty");
+            return;
+        }
+        Node temp = head;
+        while (temp != null){
+            System.out.print(temp.data+" ");
+            temp = temp.next;
+        }
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+
+        m.display();
+    }
+}
+
+2. Displaying in reverse order
+
+import java.util.*;
+class Node{
+    int data;
+    Node next,prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+            return;
+        }
+        
+        tail.next=n;
+        n.prev = tail;
+        tail = n;
+
+    }
+    void display(){
+        if (head == null){
+            System.out.println("Linked list is empty");
+            return;
+        }
+        System.out.println("In reverse order: ");
+        Node temp = tail;
+        while (temp != null){
+            System.out.print(temp.data+" ");
+            temp = temp.prev;
+        }
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+
+        m.display();
+    }
+}
