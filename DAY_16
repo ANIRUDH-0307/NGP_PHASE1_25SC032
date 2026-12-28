@@ -31,11 +31,10 @@ class Main{
             return;
         }
         Node temp = head;
-        while (temp.next != null ){
+        while (temp != null ){
             System.out.print(temp.data+" ");
             temp = temp.next;
         }
-        System.out.print(temp.data);
     }
     
     public static void main (String[] args) {
@@ -50,4 +49,58 @@ class Main{
         
         m.display();
     }
-};
+}
+
+2. Sum of Nodes
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int data){
+        this.data = data;
+        this.next = null;
+    }
+}
+
+class Main{
+    private Node head,tail = null;
+    
+    void insert(int d){
+        Node n = new Node(d);
+        if (head == null){
+            head = n;
+            tail = n;
+            return;
+        }    
+        tail.next = n;
+        tail = n;
+    }
+    void sum(){
+        int sum = 0;
+        if (head == null ){
+            System.out.println("Linked list is empty");
+            return;
+        }
+        Node temp = head;
+        while (temp != null ){
+            sum += temp.data;
+            temp = temp.next;
+        }
+        System.out.println("Sum of the nodes: "+sum);
+    }
+    
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main m = new Main();
+
+        while(n!= -1){
+            m.insert(n);
+            n = sc.nextInt();
+        }
+        
+        m.sum();
+    }
+}
+
