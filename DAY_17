@@ -52,4 +52,85 @@ class Main{
     }
 }
 
+2. Insert at position 
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int data){
+        this.data = data;
+        next = null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int data){
+        Node n = new Node(data);
+        if (head == null){
+            head = n;
+            tail = n;
+            return;
+        }
+        tail.next = n;
+        tail = n;
+    }
+    void iap(int data,int pos){
+        Node n = new Node(data);
+        if (head == null){
+            head = n;
+            tail = n;
+            return;
+        }
+        if (pos == 1){
+            n.next = head;
+            head = n;
+            return;
+        }
+        Node temp = head;
+        int i = 1;
+        while (temp!=null && i<pos-1){
+            if (temp == null){
+                System.out.println("Positon invalid");
+                return;
+            }
+            temp = temp.next;
+            i++;
+        }
+        if (temp == null){
+            System.out.println("Position invalid");
+            return;
+        }
+        n.next = temp.next;
+        temp.next = n;
+        
+    }
+    void display(){
+        if (head == null){
+            System.out.println("Linked list is empty. ");
+            return;
+        }
+        Node temp = head;
+        while(temp!=null){
+            System.out.print( temp.data+" ");
+            temp = temp.next;
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new Main();
+        while (d!=-1){
+            m.insert(d);
+            d= sc.nextInt();
+        }
+        m.display();
+        System.out.print("\nEnter postion and data to insert: ");
+        int pos = sc.nextInt();
+        d = sc.nextInt();
+        
+        m.iap(d,pos);
+        m.display();
+    }
+}
 
