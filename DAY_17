@@ -52,7 +52,10 @@ class Main{
     }
 }
 
-2. Insert at position in singly linked list
+
+LINKED LIST 
+
+1. Insert at position in singly linked list
 
 import java.util.*;
 class Node{
@@ -134,7 +137,7 @@ class Main{
     }
 }
 
-3. Insert at point in doubly linked list
+2. Insert at point in doubly linked list
 
 import java.util.*;
 class Node{
