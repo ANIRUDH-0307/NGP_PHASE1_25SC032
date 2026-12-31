@@ -303,8 +303,7 @@ class  Main{
                     break;
                 }
                 char t = pop();
-                if((t == '(' && ch != ')') || (t == '[' && ch != ']') || (t == '{' && ch != '}'))
-{
+                if((t == '(' && ch != ')') || (t == '[' && ch != ']') || (t == '{' && ch != '}')){
                     valid = false;
                     break;
                 }
