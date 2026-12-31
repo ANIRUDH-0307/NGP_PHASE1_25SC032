@@ -79,3 +79,31 @@ class Main{
     }
 }
 
+REVERSING STRING USING STACK
+
+import java.util.*;
+class  Main{
+    static char arr[];
+    static int top =-1;
+    static void push(char ch)
+    {
+        arr[++top] = ch;
+    }
+    static char pop()
+    {
+        return arr[top--];
+    }
+    public static void main (String[] args) {
+        Scanner sc= new Scanner(System.in);
+        String str = sc.nextLine();
+        arr = new char[str.length()];
+        for (int i=0; i<str.length();i++){
+            push(str.charAt(i));
+        }
+        String rev = "";
+        for (int i=0; i<str.length();i++){
+            rev += pop();
+        }
+        System.out.println(rev);
+    }
+}
